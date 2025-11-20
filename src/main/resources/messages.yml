@@ -1,0 +1,21 @@
+prefix: "#E0EFFF&lS#D7EBFF&lC#CDE7FF&lR#C4E3FF&lO#BBDFFF&lL#B1DBFF&lL#A8D7FF&lC#9FD3FF&lR#95CFFF&lE#8CCBFF&lD#83C7FF&lI#79C3FF&lT#70BFFF&lS &8»&r"
+commands:
+  usage: "%prefix% #FF0000🚫 Invalid usage. &7Use &f/sc help &7to see all commands."
+  reload:
+    error: "%prefix% #FF0000🚫 Failed on plugin reload."
+    success: "%prefix% #a0ff72✔ Plugin reloaded."
+  start:
+    already: "%prefix% #FF0000🚫 Credits are already started."
+    success: "%prefix% #a0ff72✔ Started Credits."
+  stop:
+    already: "%prefix% #FF0000🚫 Credits are already stopped."
+    success: "%prefix% #ff7272❌ Stopped Credits."
+  help:
+    - ""
+    - "&f&lꜱᴄʀᴏʟʟᴄʀᴇᴅɪᴛꜱ ᴄᴏᴍᴍᴀɴᴅ ᴜꜱᴀɢᴇꜱ:"
+    - ""
+    - "#fff18d/ꜱᴄ start &7- Starts Credits."
+    - "#fff18d/ꜱᴄ stop &7- Stops Credits."
+    - "#fff18d/ꜱᴄ reload &7- Reloads configuration files."
+    - "#fff18d/ꜱᴄ help &7- Shows this message."
+    - ""

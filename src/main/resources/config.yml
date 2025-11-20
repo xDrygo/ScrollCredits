@@ -1,0 +1,92 @@
+animation: # Configuración de animación
+  location:
+    world: "world"      # Mundo donde aparecen
+    x: 0.5              # Coordenada X
+    y: 100.0            # Coordenada Y (altura base)
+    z: 0.5              # Coordenada Z
+    yaw: 0.0            # Rotación horizontal
+    pitch: 0.0          # Rotación vertical
+  scroll-speed: 0.015 # Velocidad de scroll (bloques por tick) - valores más altos = más rápido
+  start-y-offset: -2.0 # Offset Y donde aparecen los créditos (relativo al jugador)
+  end-y-offset: 4.0 # Offset Y donde desaparecen los créditos
+  line-spacing: 0.5 # Espaciado entre líneas (bloques)
+  relative-position: true # Si es false, aparecen en posición fija en el mundo
+
+# Configuración visual de los text displays
+display:
+  # Billboard - el texto siempre mira al jugador
+  billboard: true
+
+  # Ver a través de bloques
+  see-through: false
+
+  # Sombra en el texto
+  shadowed: true
+
+  # Ancho de línea (píxeles)
+  line-width: 200
+
+  # Color de fondo (ARGB: alpha,red,green,blue) - 0,0,0,0 = transparente
+  background-color: "0,0,0,0"
+
+  # Opacidad por defecto (0-255)
+  default-opacity: 255
+
+  # Escala por defecto para texto normal
+  default-scale: 1.0
+
+  # Escala para texto en negrita
+  bold-scale: 1.5
+
+# ========================================
+# Configuración de las líneas de créditos
+# ========================================
+# ETIQUETAS DISPONIBLES:
+#
+# ESCALA:
+#   <s:1.5>  - Define el tamaño del texto (1.0 = normal, 2.0 = doble tamaño)
+#
+# FORMATO:
+#   &l       - NEGRITA (Bold)
+#   &o       - CURSIVA (Italic)
+#   &n       - SUBRAYADO (Underline)
+#   &m       - TACHADO (Strikethrough)
+#   &k       - OFUSCADO (Obfuscated/Magic)
+#   &r       - RESET formatos (no afecta color)
+#
+# COLORES LEGACY:
+#   &0 - Negro         &8 - Gris Oscuro
+#   &1 - Azul Oscuro   &9 - Azul
+#   &2 - Verde Oscuro  &a - Verde
+#   &3 - Aqua Oscuro   &b - Aqua
+#   &4 - Rojo Oscuro   &c - Rojo
+#   &5 - Púrpura       &d - Rosa
+#   &6 - Dorado        &e - Amarillo
+#   &7 - Gris          &f - Blanco
+#
+# COLOR HEX:
+#   #RRGGBB  - Color personalizado (ej: #FF5733, #00FF00)
+#
+# EJEMPLOS:
+#   "&6&l<s:2.0>TÍTULO GRANDE"     - Dorado, negrita, tamaño 2.0
+#   "&7&oTexto en cursiva"         - Gris, cursiva
+#   "#FF5733Texto en rojo custom"  - Color hex personalizado
+#   "&a&n&lTexto verde subrayado"  - Verde, subrayado, negrita
+#
+# NOTAS:
+#   - Solo el PRIMER color se aplica por línea
+#   - Los formatos (&l, &o, &n) se pueden combinar
+#   - <s:valor> define escala personalizada (ignora default-scale)
+# ========================================
+
+credits:
+  lines:
+    # Título principal
+    - "<s:2.0>#E0EFFF&lS#D7EBFF&lC#CDE7FF&lR#C4E3FF&lO#BBDFFF&lL#B1DBFF&lL#A8D7FF&lC#9FD3FF&lR#95CFFF&lE#8CCBFF&lD#83C7FF&lI#79C3FF&lT#70BFFF&lS"
+    - ""
+    - "&0&l0 &1&l1 &2&l2 &3&l3 &4&l4 &5&l5 &6&l6 &7&l7"
+    - "&8&l8 &9&l9 &a&la &b&lb &c&lc &d&ld &e&le &f&lf"
+    - ""
+    - "&lBOLD &o&LITALIC &n&lUNDERLINE &m&lSTRIKETHROUGH &k&lOFUSCATED &b&lRE&r&lSET"
+    - ""
+    - "#fffaab&lPlugin made by drygo.dev"
